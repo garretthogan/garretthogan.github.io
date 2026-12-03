@@ -57,6 +57,17 @@ function renderSelectedWork() {
     const copy = el('span', { className: 'work-item__copy' });
     copy.appendChild(el('span', { className: 'work-item__title', text: project.title }));
     copy.appendChild(el('span', { className: 'work-item__description', text: project.description }));
+    if (project.image) {
+      copy.appendChild(el('img', {
+        className: 'work-item__preview',
+        src: project.image,
+        alt: '',
+        width: 1200,
+        height: 630,
+        loading: 'lazy',
+        decoding: 'async',
+      }));
+    }
     link.appendChild(copy);
     link.appendChild(el('span', { className: 'work-item__arrow', 'aria-hidden': 'true', text: '↗' }));
 

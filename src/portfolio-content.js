@@ -39,10 +39,11 @@ export const portfolioContent = {
     },
     {
       number: '03',
-      title: 'Deck Dynasty',
+      title: 'Swift Strike',
       description:
-        'A playable football roguelike card battler with turn-based strategy, opponent behavior, onboarding, and progression.',
-      href: 'https://deck-dynasty.vercel.app/',
+        'A blackjack-inspired roguelike deckbuilder. Duel samurai and upgrade the deck you share with your opponents.',
+      href: 'https://playswiftstrike.vercel.app/',
+      image: '/portfolio/swift-strike.jpg',
     },
   ],
 

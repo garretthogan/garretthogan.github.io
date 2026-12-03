@@ -237,6 +237,14 @@ a {
   text-wrap: pretty;
 }
 
+.work-item__preview {
+  display: block;
+  width: min(100%, 15rem);
+  height: auto;
+  margin-top: 0.45rem;
+  border: 1px solid var(--portfolio-line);
+}
+
 .work-item__arrow {
   color: var(--portfolio-accent);
   font-size: 1.15rem;
